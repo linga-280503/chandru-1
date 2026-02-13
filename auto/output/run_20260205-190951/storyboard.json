@@ -1,0 +1,63 @@
+{
+  "generator": "placeholder",
+  "config": {
+    "width": 768,
+    "height": 512,
+    "steps": 25,
+    "guidance": 7.0,
+    "seed": null
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "text": "Raghav loved watching the sunrise every morning. One day, he noticed a small injured bird near his doorstep. He gently picked it up and gave it water. The bird slowly recovered over the next few days.",
+      "keywords": [
+        "bird",
+        "day",
+        "days",
+        "doorstep",
+        "every",
+        "few",
+        "gave",
+        "gently"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, bird, day, days, doorstep, every, few, gave, gently. Scene: Raghav loved watching the sunrise every morning. One day, he noticed a small injured bird near his doorstep. He gently picked it up and gave it water. The bird slowly recovered over the next few days.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-190951\\01_Raghav_loved_watching_th.png"
+    },
+    {
+      "index": 2,
+      "text": "Raghav talked to it every morning like a friend. Finally, the bird became strong enough to fly again. He took it outside and opened his hands. The bird flew high but turned back once.",
+      "keywords": [
+        "bird",
+        "again",
+        "back",
+        "became",
+        "enough",
+        "every",
+        "finally",
+        "flew"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, bird, again, back, became, enough, every, finally, flew. Scene: Raghav talked to it every morning like a friend. Finally, the bird became strong enough to fly again. He took it outside and opened his hands. The bird flew high but turned back once.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-190951\\02_Raghav_talked_to_it_ever.png"
+    },
+    {
+      "index": 3,
+      "text": "It circled above him as if saying “Thank you.” And from that day, Raghav looked for the bird in every sunrise.",
+      "keywords": [
+        "above",
+        "bird",
+        "circled",
+        "day",
+        "every",
+        "looked",
+        "raghav",
+        "saying"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, above, bird, circled, day, every, looked, raghav, saying. Scene: It circled above him as if saying “Thank you.” And from that day, Raghav looked for the bird in every sunrise.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-190951\\03_It_circled_above_him_as.png"
+    }
+  ]
+}

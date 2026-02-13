@@ -1,0 +1,63 @@
+{
+  "generator": "placeholder",
+  "config": {
+    "width": 768,
+    "height": 512,
+    "steps": 25,
+    "guidance": 7.0,
+    "seed": 0
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "text": "Arun and Kaviya walked to school every morning together. One day, they found Chotu, a small puppy crying near the road. Arun immediately took it in his hands. Kaviya checked and found its leg slightly hurt.",
+      "keywords": [
+        "arun",
+        "found",
+        "kaviya",
+        "checked",
+        "chotu",
+        "crying",
+        "day",
+        "every"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, arun, found, kaviya, checked, chotu, crying, day, every. Scene: Arun and Kaviya walked to school every morning together. One day, they found Chotu, a small puppy crying near the road. Arun immediately took it in his hands. Kaviya checked and found its leg slightly hurt.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-193101\\01_Arun_and_Kaviya_walked_t.png"
+    },
+    {
+      "index": 2,
+      "text": "They carried Chotu to an old man nearby who was a retired teacher. The old man gently treated the puppy’s wound. Arun and Kaviya stayed with Chotu until it stopped crying.",
+      "keywords": [
+        "chotu",
+        "man",
+        "old",
+        "arun",
+        "carried",
+        "crying",
+        "gently",
+        "kaviya"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, chotu, man, old, arun, carried, crying, gently, kaviya. Scene: They carried Chotu to an old man nearby who was a retired teacher. The old man gently treated the puppy’s wound. Arun and Kaviya stayed with Chotu until it stopped crying.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-193101\\02_They_carried_Chotu_to_an.png"
+    },
+    {
+      "index": 3,
+      "text": "After some days, the puppy became active and playful. Chotu followed them to school every morning happily. And the small act of kindness made Arun & Kaviya feel proud every day.",
+      "keywords": [
+        "every",
+        "act",
+        "active",
+        "after",
+        "arun",
+        "became",
+        "chotu",
+        "day"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, every, act, active, after, arun, became, chotu, day. Scene: After some days, the puppy became active and playful. Chotu followed them to school every morning happily. And the small act of kindness made Arun & Kaviya feel proud every day.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-193101\\03_After_some_days,_the_pup.png"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "generator": "placeholder",
+  "config": {
+    "width": 768,
+    "height": 512,
+    "steps": 25,
+    "guidance": 7.0,
+    "seed": 0
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "text": "Arun – main hero, calm & kind boy Kaviya – his best friend, brave & clever Chotu – one small street dog Old Man – retired teacher, kind‑hearted Arun and Kaviya walked to school every morning together.",
+      "keywords": [
+        "arun",
+        "kaviya",
+        "kind",
+        "best",
+        "boy",
+        "brave",
+        "calm",
+        "chotu"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, arun, kaviya, kind, best, boy, brave, calm, chotu. Scene: Arun – main hero, calm & kind boy Kaviya – his best friend, brave & clever Chotu – one small street dog Old Man – retired teacher, kind‑hearted Arun and Kaviya walked to school every morning together.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-191857\\01_Arun_–_main_hero,_calm_&.png"
+    },
+    {
+      "index": 2,
+      "text": "One day, they found Chotu, a small puppy crying near the road. Arun immediately took it in his hands. Kaviya checked and found its leg slightly hurt. They carried Chotu to an old man nearby who was a retired teacher.",
+      "keywords": [
+        "chotu",
+        "found",
+        "arun",
+        "carried",
+        "checked",
+        "crying",
+        "day",
+        "hands"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, chotu, found, arun, carried, checked, crying, day, hands. Scene: One day, they found Chotu, a small puppy crying near the road. Arun immediately took it in his hands. Kaviya checked and found its leg slightly hurt. They carried Chotu to an old man nearby who was a retired teacher.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-191857\\02_One_day,_they_found_Chot.png"
+    },
+    {
+      "index": 3,
+      "text": "The old man gently treated the puppy’s wound. Arun and Kaviya stayed with Chotu until it stopped crying. After some days, the puppy became active and playful. Chotu followed them to school every morning happily.",
+      "keywords": [
+        "chotu",
+        "puppy",
+        "active",
+        "after",
+        "arun",
+        "became",
+        "crying",
+        "days"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, chotu, puppy, active, after, arun, became, crying, days. Scene: The old man gently treated the puppy’s wound. Arun and Kaviya stayed with Chotu until it stopped crying. After some days, the puppy became active and playful. Chotu followed them to school every morning happily.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-191857\\03_The_old_man_gently_treat.png"
+    },
+    {
+      "index": 4,
+      "text": "And the small act of kindness made Arun & Kaviya feel proud every day.",
+      "keywords": [
+        "act",
+        "arun",
+        "day",
+        "every",
+        "feel",
+        "kaviya",
+        "kindness",
+        "made"
+      ],
+      "prompt_positive": "anime style, vibrant colors, crisp lineart, dramatic lighting, professional composition, high detail, 2D illustration, artstation, sakuga, cel shading, cinematic lighting, studio quality, dynamic angle, expressive faces, act, arun, day, every, feel, kaviya, kindness, made. Scene: And the small act of kindness made Arun & Kaviya feel proud every day.",
+      "prompt_negative": "blurry, lowres, low quality, bad anatomy, extra fingers, deformed, watermark, text, logo, nsfw, jpeg artifacts, noise",
+      "image_path": "output\\run_20260205-191857\\04_And_the_small_act_of_kin.png"
+    }
+  ]
+}
